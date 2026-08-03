@@ -20,10 +20,10 @@ ax1.set_ylabel("Enflasyon Oranı")
 ax1.yaxis.set_major_formatter(StrMethodFormatter('%{x:,.0f}'))
 
 x_noktalari = enf["Tarih"][::2]
-x_etiketleri = x_noktalari.dt.strftime("%B-%Y")
+x_tarihler = x_noktalari.dt.strftime("%B-%Y")
 
 ax1.set_xticks(x_noktalari)
-ax1.set_xticklabels(x_etiketleri, rotation=60)
+ax1.set_xticklabels(x_tarihler, rotation=60)
 
 ax2 = ax1.twinx()
 ax2.plot(iszlk["Tarih"], iszlk["İşsizlik Oranı"], marker="s", color="green", label="İşsizlik Oranı")
